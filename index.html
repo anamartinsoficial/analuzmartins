@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2a1450">
+<title>Ana Martins, Direção de Arte</title>
+<meta name="description" content="Portfólio de Ana Martins, diretora de criação com 15 anos de experiência. Marca, campanha e sistema, do conceito ao arquivo fechado.">
+<meta property="og:title" content="Ana Martins, Direção de Arte">
+<meta property="og:description" content="Marca, campanha e sistema, do conceito ao arquivo fechado.">
+<meta property="og:image" content="img/01-sampaio.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --creme: #faf6f1; --papel: #ffffff; --tinta: #1d1530; --cinza: #6b6378; --linha: #e9e1f2;
+    --lilas-claro: #efe8fb; --roxo: #5b2a86; --noite: #2a1450; --eletrico: #3b2bd6;
+    --magenta: #d6336c; --vinho: #b8235a; --coral: #f05a3a; --sol: #f5c242; --ceu: #63c3e6; --lilas: #b9a0ec;
+    --titulo: "Unbounded", system-ui, sans-serif;
+    --texto: "Figtree", -apple-system, "Segoe UI", system-ui, sans-serif;
+    --raio: 28px;
+    --gutter: clamp(16px, 4vw, 40px);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { font-family: var(--texto); background: var(--creme); color: var(--tinta); font-size: 17px; line-height: 1.55; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  ul, ol { list-style: none; }
+  :focus-visible { outline: 3px solid var(--eletrico); outline-offset: 3px; border-radius: 8px; }
+  ::selection { background: var(--sol); color: var(--tinta); }
+
+  .wrap { max-width: 1200px; margin: 0 auto; padding-inline: var(--gutter); }
+
+  /* topo */
+  .topo { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--creme) 90%, transparent);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px; }
+  .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .selo { width: 36px; height: 36px; border-radius: 50%; flex: none;
+    background: radial-gradient(circle at 30% 30%, var(--sol), transparent 55%),
+                radial-gradient(circle at 75% 40%, var(--magenta), transparent 60%),
+                radial-gradient(circle at 40% 80%, var(--eletrico), transparent 60%), var(--roxo); }
+  .marca span { font-family: var(--titulo); font-weight: 700; font-size: 1rem; letter-spacing: -.01em; color: var(--noite); white-space: nowrap; }
+  .topo nav { display: flex; align-items: center; gap: 22px; font-weight: 600; font-size: .95rem; }
+  .topo nav a { text-decoration: none; color: var(--noite); transition: color .15s; }
+  .topo nav a:hover { color: var(--eletrico); }
+  .ir { font-family: var(--titulo); font-weight: 700; font-size: .8rem; background: var(--noite); color: #fff !important;
+    border-radius: 99px; padding: 10px 16px; white-space: nowrap; transition: background .15s; }
+  .ir:hover { background: var(--eletrico); }
+
+  /* tipografia */
+  .olho { font-family: var(--titulo); font-weight: 500; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--roxo); margin-bottom: 10px; }
+  h2.grande { font-family: var(--titulo); font-weight: 800; font-size: clamp(1.6rem, 4.6vw, 2.8rem); line-height: 1.08;
+    letter-spacing: -.02em; color: var(--noite); max-width: 18em; margin-bottom: 16px; }
+  .lead { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 38em; }
+  .secao { margin: clamp(64px, 10vw, 112px) 0; scroll-margin-top: 80px; }
+
+  /* balões */
+  .baloes { display: flex; flex-wrap: wrap; gap: 8px 10px; margin-bottom: 22px; }
+  .balao { display: inline-block; background: rgba(255,255,255,.94); color: var(--coral); border: 1.5px solid var(--coral);
+    border-radius: 12px 12px 12px 3px; padding: 4px 14px; font-weight: 600; font-size: .9rem; }
+  .baloes .balao:nth-child(even) { transform: translateY(10px); }
+
+  /* abertura com esferas */
+  .hero { position: relative; overflow: hidden; isolation: isolate; border-radius: var(--raio); background: var(--noite); color: #fff;
+    padding: clamp(40px, 8vw, 96px) clamp(22px, 6vw, 72px) clamp(36px, 7vw, 80px); margin-top: 6px; }
+  .hero h1 { font-family: var(--titulo); font-weight: 800; font-size: clamp(2.1rem, 6.6vw, 4.8rem); line-height: 1.02;
+    letter-spacing: -.03em; max-width: 13em; }
+  .hero p { color: rgba(255,255,255,.9); font-size: clamp(1.02rem, 2.2vw, 1.25rem); max-width: 34em; margin-top: 20px; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .btn-claro { display: inline-block; background: #fff; color: var(--noite); border-radius: 99px; padding: 15px 26px;
+    font-family: var(--titulo); font-weight: 700; font-size: .92rem; text-decoration: none; transition: background .15s, color .15s; }
+  .btn-contorno { display: inline-block; border: 1.5px solid rgba(255,255,255,.7); color: #fff; border-radius: 99px; padding: 14px 24px;
+    font-family: var(--titulo); font-weight: 500; font-size: .92rem; text-decoration: none; transition: background .15s, color .15s, border-color .15s; }
+  .btn-claro:hover, .btn-contorno:hover { background: var(--sol); color: var(--tinta); border-color: var(--sol); }
+  .esfera { position: absolute; border-radius: 50%; filter: blur(56px); opacity: .9; z-index: -1; }
+  .e1 { width: 380px; height: 380px; background: var(--eletrico); top: -120px; left: -90px; }
+  .e2 { width: 360px; height: 360px; background: var(--magenta); bottom: -160px; right: -60px; }
+  .e3 { width: 240px; height: 240px; background: var(--coral); top: 25%; right: 20%; opacity: .7; }
+  .e4 { width: 200px; height: 200px; background: var(--sol); bottom: -80px; left: 22%; opacity: .55; }
+  .grao::after { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .12; mix-blend-mode: overlay; pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
+
+  /* números */
+  .numeros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 14px; }
+  .numeros div { border-radius: 24px; padding: 22px 18px 20px; min-height: 170px; display: flex; flex-direction: column; justify-content: space-between; }
+  .numeros b { font-family: var(--titulo); font-weight: 800; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1; letter-spacing: -.03em; }
+  .numeros span { font-size: .92rem; line-height: 1.35; margin-top: 16px; }
+  .n1 { background: var(--eletrico); color: #fff; } .n2 { background: var(--vinho); color: #fff; }
+  .n3 { background: var(--sol); } .n4 { background: var(--ceu); }
+
+  /* índice */
+  .indice { background: var(--papel); border: 1.5px solid var(--linha); border-radius: var(--raio); padding: 8px clamp(14px, 3vw, 28px); }
+  .indice a { display: grid; grid-template-columns: 42px 1fr auto auto; gap: 18px; align-items: center; padding: 16px 0;
+    border-bottom: 1px solid var(--linha); text-decoration: none; transition: opacity .15s, color .15s; }
+  .indice li:last-child a { border-bottom: 0; }
+  .indice .num { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-family: var(--titulo); font-weight: 700; font-size: .78rem; color: #fff; }
+  .indice li:nth-child(4n+1) .num { background: var(--eletrico); }
+  .indice li:nth-child(4n+2) .num { background: var(--vinho); }
+  .indice li:nth-child(4n+3) .num { background: var(--coral); color: var(--tinta); }
+  .indice li:nth-child(4n+4) .num { background: var(--sol); color: var(--tinta); }
+  .indice .t { font-family: var(--titulo); font-weight: 700; font-size: clamp(1.05rem, 2.6vw, 1.9rem); line-height: 1.12; letter-spacing: -.02em; color: var(--noite); }
+  .tag { display: inline-block; font-size: .78rem; font-weight: 700; padding: 4px 12px; border-radius: 99px; background: var(--lilas-claro); color: var(--roxo); white-space: nowrap; }
+  .ano { font-size: .88rem; color: var(--cinza); min-width: 7.5em; text-align: right; font-variant-numeric: tabular-nums; }
+  .indice .thumb { display: none; }
+  .indice ol:hover a { opacity: .35; }
+  .indice a:hover, .indice a:focus-visible { opacity: 1; }
+  .indice a:hover .t { color: var(--eletrico); }
+
+  .preview { position: fixed; left: 0; top: 0; z-index: 20; width: min(28vw, 420px); pointer-events: none; opacity: 0; transition: opacity .15s; }
+  .preview.on { opacity: 1; }
+  .preview img { width: 100%; border-radius: 20px; box-shadow: 0 18px 50px rgba(29,21,48,.25); }
+
+  /* cases */
+  .cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .case { background: var(--papel); border: 1.5px solid var(--linha); border-radius: var(--raio); overflow: hidden;
+    display: flex; flex-direction: column; scroll-margin-top: 90px; transition: transform .18s ease, box-shadow .18s ease; }
+  .case:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(29,21,48,.10); }
+  .case.largo { grid-column: 1 / -1; }
+  .case .img { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--lilas-claro); }
+  .case.largo .img { aspect-ratio: 21 / 9; }
+  .case .img img { width: 100%; height: 100%; object-fit: cover; }
+  .case .txt { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .case .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: .85rem; color: var(--cinza); }
+  .case .meta b { font-family: var(--titulo); font-weight: 700; font-size: .78rem; color: var(--roxo); }
+  .case h3 { font-family: var(--titulo); font-weight: 700; font-size: clamp(1.15rem, 2.4vw, 1.5rem); line-height: 1.15; letter-spacing: -.015em; color: var(--noite); }
+  .case p { color: var(--tinta); max-width: 36em; }
+  .case .ver { margin-top: auto; padding-top: 6px; font-weight: 700; font-size: .95rem; color: var(--eletrico); text-decoration: none; }
+  .case .ver:hover { text-decoration: underline; text-underline-offset: .2em; }
+
+  .formacao { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+  .card { background: var(--papel); border: 1.5px solid var(--linha); border-radius: 24px; padding: 22px 22px 24px; }
+  .card .badge { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-family: var(--titulo); font-weight: 700; font-size: .8rem; color: #fff; margin-bottom: 14px; }
+  .b1 { background: var(--eletrico); } .b2 { background: var(--vinho); } .b3 { background: var(--coral); color: var(--tinta) !important; } .b4 { background: var(--sol); color: var(--tinta) !important; }
+  .card b { display: block; font-family: var(--titulo); font-weight: 700; font-size: 1rem; line-height: 1.25; color: var(--noite); margin-bottom: 6px; }
+  .card span { font-size: .94rem; color: var(--cinza); }
+  .card .agora { display: inline-block; margin-top: 10px; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+    background: var(--eletrico); color: #fff; border-radius: 99px; padding: 4px 10px; }
+  .extra { margin-top: 14px; background: var(--lilas-claro); border-radius: 20px; padding: 16px 20px; color: var(--noite); }
+
+  /* sobre */
+  .sobre { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; align-items: start; }
+  .lista li { position: relative; padding: 11px 0 11px 30px; border-bottom: 1px solid var(--linha); }
+  .lista li:last-child { border-bottom: none; }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 19px; width: 10px; height: 10px; border-radius: 50%; background: var(--roxo); }
+  .lista li b { color: var(--noite); }
+
+  /* contato */
+  .contato { position: relative; overflow: hidden; isolation: isolate; border-radius: var(--raio); background: var(--eletrico); color: #fff; padding: clamp(28px, 6vw, 64px); }
+  .contato .olho { color: rgba(255,255,255,.75); }
+  .contato .email { display: inline-block; font-family: var(--titulo); font-weight: 800; font-size: clamp(1.35rem, 4.6vw, 3rem); line-height: 1.05;
+    letter-spacing: -.02em; color: #fff; text-decoration: none; word-break: break-word; margin: 6px 0 24px; }
+  .contato .email:hover { color: var(--sol); }
+
+  /* rodapé */
+  .rodape { margin-top: clamp(48px, 8vw, 88px); background: var(--noite); color: rgba(255,255,255,.85); border-radius: var(--raio) var(--raio) 0 0; padding: 28px 0 34px; font-size: .92rem; }
+  .rodape .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; }
+  .rodape a { color: #fff; }
+
+  /* responsivo */
+  @media (max-width: 900px) {
+    .numeros { grid-template-columns: 1fr 1fr; }
+    .sobre { grid-template-columns: 1fr; }
+    .indice .ano { display: none; }
+    .indice a { grid-template-columns: 42px 1fr auto; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .topo nav .nav-s { display: none; }
+    .cases, .formacao { grid-template-columns: 1fr; }
+    .case .img, .case.largo .img { aspect-ratio: 4 / 3; }
+    .indice a { grid-template-columns: 36px 1fr 56px; gap: 12px; }
+    .indice .num { width: 36px; height: 36px; font-size: .7rem; }
+    .indice .tag { display: none; }
+    .indice .thumb { display: block; width: 56px; height: 56px; object-fit: cover; border-radius: 14px; }
+    .numeros div { min-height: 140px; }
+  }
+  @media (max-width: 400px) { .numeros { grid-template-columns: 1fr; } .numeros div { min-height: 0; } }
+  @media (hover: none) { .preview { display: none; } .indice ol:hover a { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+    .case:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#"><span class="selo" aria-hidden="true"></span><span>Ana Martins</span></a>
+    <nav aria-label="Seções">
+      <a href="#trabalhos" class="nav-s">Trabalhos</a>
+      <a href="#formacao" class="nav-s">Formação</a>
+      <a href="#sobre" class="nav-s">Sobre</a>
+      <a class="ir" href="#contato">Contato &rarr;</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero grao">
+    <span class="esfera e1"></span><span class="esfera e2"></span><span class="esfera e3"></span><span class="esfera e4"></span>
+    <div class="baloes" aria-hidden="true"><span class="balao">marca</span><span class="balao">campanha</span><span class="balao">sistema</span></div>
+    <h1>Direção de arte do conceito ao arquivo fechado.</h1>
+    <p>Sou Ana Martins, diretora de criação com 15 anos de experiência entre setor público, agência e terceiro setor. Hoje, fundadora da POV MKT e mestranda na FGV.</p>
+    <div class="acoes">
+      <a class="btn-claro" href="#trabalhos">Ver trabalhos &rarr;</a>
+      <a class="btn-contorno" href="https://anamartinsoficial.github.io" target="_blank" rel="noopener">Currículo ↗</a>
+    </div>
+  </section>
+
+  <section class="secao" aria-label="Em números">
+    <div class="numeros">
+      <div class="n1"><b>15 anos</b><span>de experiência em comunicação e direção de arte</span></div>
+      <div class="n2"><b>6</b><span>pessoas no time que dirigi no RenovaBR, de arte a motion</span></div>
+      <div class="n3"><b>13 mi</b><span>de alcance no Instagram do RenovaBR, com criação dirigida e mídia paga</span></div>
+      <div class="n4"><b>45 mil</b><span>leads de newsletter, com 40% de taxa de abertura</span></div>
+    </div>
+  </section>
+
+  <section class="secao" id="trabalhos" aria-labelledby="h-trab">
+    <div class="olho">Índice</div>
+    <h2 class="grande" id="h-trab">Dez trabalhos</h2>
+    <div class="indice">
+      <ol>
+        <li><a href="#p01" data-img="img/01-sampaio.jpg"><span class="num">01</span><span class="t">Soldado Sampaio 10</span><span class="tag">Campanha</span><span class="ano">2026</span><img class="thumb" src="img/01-sampaio.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p02" data-img="img/02-santo-andre.jpg"><span class="num">02</span><span class="t">Santo André</span><span class="tag">Rebranding</span><span class="ano"></span><img class="thumb" src="img/02-santo-andre.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p03" data-img="img/03-renovabr.jpg"><span class="num">03</span><span class="t">RenovaBR</span><span class="tag">Editorial</span><span class="ano">2021 a 2024</span><img class="thumb" src="img/03-renovabr.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p04" data-img="img/04-ismart.jpg"><span class="num">04</span><span class="t">Ismart</span><span class="tag">Editorial</span><span class="ano">2024</span><img class="thumb" src="img/04-ismart.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p05" data-img="img/05-vozes-femininas.jpg"><span class="num">05</span><span class="t">Vozes Femininas do Brasil</span><span class="tag">Marca</span><span class="ano"></span><img class="thumb" src="img/05-vozes-femininas.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p06" data-img="img/06-marisqueiras.jpg"><span class="num">06</span><span class="t">Marisqueiras da Lagoa Mundaú</span><span class="tag">Identidade</span><span class="ano"></span><img class="thumb" src="img/06-marisqueiras.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p07" data-img="img/07-bullara.jpg"><span class="num">07</span><span class="t">Bullara.co</span><span class="tag">Branding</span><span class="ano"></span><img class="thumb" src="img/07-bullara.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p08" data-img="img/08-governo-rj.jpg"><span class="num">08</span><span class="t">Governo do Estado do Rio</span><span class="tag">Social media</span><span class="ano">2019 a 2020</span><img class="thumb" src="img/08-governo-rj.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p09" data-img="img/09-porto-alegre.jpg"><span class="num">09</span><span class="t">Prefeitura de Porto Alegre</span><span class="tag">Social media</span><span class="ano">2017 a 2019</span><img class="thumb" src="img/09-porto-alegre.jpg" alt="" loading="lazy"></a></li>
+        <li><a href="#p10" data-img="img/10-eleicoes-2018.jpg"><span class="num">10</span><span class="t">Eleições 2018</span><span class="tag">Logofólio</span><span class="ano">2018</span><img class="thumb" src="img/10-eleicoes-2018.jpg" alt="" loading="lazy"></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="secao" aria-label="Cases">
+    <div class="cases">
+      <article class="case largo" id="p01">
+        <a class="img" href="https://www.behance.net/gallery/257335357/Soldado-Sampaio-10-Governo-de-Roraima-2026" target="_blank" rel="noopener"><img src="img/01-sampaio.jpg" width="1600" height="1067" alt="Apoiador agita bandeira da campanha Soldado Sampaio 10 numa avenida ao pôr do sol" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>01</b><span class="tag">Campanha</span>2026</div><h3>Soldado Sampaio 10</h3><p>Direção de arte geral da campanha ao governo de Roraima: marca, rua, comitê, redes e TV, com um time de dez pessoas e a produtora dos programas.</p><a class="ver" href="https://www.behance.net/gallery/257335357/Soldado-Sampaio-10-Governo-de-Roraima-2026" target="_blank" rel="noopener">Ver case no Behance ↗</a></div>
+      </article>
+      <article class="case" id="p02">
+        <a class="img" href="https://www.behance.net/gallery/251926313/Santo-Andr-Rebranding" target="_blank" rel="noopener"><img src="img/02-santo-andre.jpg" width="1400" height="781" alt="Embalagem de picanha suína com a nova marca Santo André" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>02</b><span class="tag">Rebranding</span></div><h3>Santo André</h3><p>Sistema de marca completo para cliente privado de porte.</p><a class="ver" href="https://www.behance.net/gallery/251926313/Santo-Andr-Rebranding" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+      <article class="case" id="p03">
+        <a class="img" href="https://www.behance.net/gallery/247924987/RenovaBR-Annual-Reports-20212024" target="_blank" rel="noopener"><img src="img/03-renovabr.jpg" width="1400" height="933" alt="Capas dos relatórios anuais do RenovaBR de 2021 a 2024" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>03</b><span class="tag">Editorial</span>2021 a 2024</div><h3>RenovaBR, relatórios anuais</h3><p>Quatro anos de consistência editorial dentro do mesmo sistema.</p><a class="ver" href="https://www.behance.net/gallery/247924987/RenovaBR-Annual-Reports-20212024" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+      <article class="case" id="p04">
+        <a class="img" href="https://www.behance.net/gallery/247941781/Ismart-Activity-Report-2024-Editorial-Design" target="_blank" rel="noopener"><img src="img/04-ismart.jpg" width="1400" height="948" alt="Página dupla do relatório de atividades 2024 do Ismart" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>04</b><span class="tag">Editorial</span>2024</div><h3>Ismart, relatório de atividades</h3><p>Projeto gráfico e diagramação do relatório institucional.</p><a class="ver" href="https://www.behance.net/gallery/247941781/Ismart-Activity-Report-2024-Editorial-Design" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+      <article class="case" id="p05">
+        <a class="img" href="https://www.behance.net/gallery/250065479/Vozes-Femininas-do-Brasil-Marca" target="_blank" rel="noopener"><img src="img/05-vozes-femininas.jpg" width="1400" height="789" alt="Ecobag com a marca Vozes Femininas do Brasil sobre fundo roxo" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>05</b><span class="tag">Marca</span></div><h3>Vozes Femininas do Brasil</h3><p>Identidade para projeto de impacto social.</p><a class="ver" href="https://www.behance.net/gallery/250065479/Vozes-Femininas-do-Brasil-Marca" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+      <article class="case largo" id="p06">
+        <a class="img" href="https://www.behance.net/gallery/250040093/Identidade-Visual-Marisqueiras-da-Lagoa-Mundau" target="_blank" rel="noopener"><img src="img/06-marisqueiras.jpg" width="1400" height="781" alt="Ponto de venda com a marca Marisqueiras da Lagoa Mundaú" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>06</b><span class="tag">Identidade visual</span></div><h3>Marisqueiras da Lagoa Mundaú</h3><p>Identidade visual para a produção das marisqueiras da Lagoa Mundaú, em Alagoas.</p><a class="ver" href="https://www.behance.net/gallery/250040093/Identidade-Visual-Marisqueiras-da-Lagoa-Mundau" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+      <article class="case" id="p07">
+        <a class="img" href="https://www.behance.net/gallery/251930591/Bullaraco-branding" target="_blank" rel="noopener"><img src="img/07-bullara.jpg" width="1400" height="788" alt="Canecas brancas com a marca Bullara.co" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>07</b><span class="tag">Branding</span></div><h3>Bullara.co</h3><p>Marca, ícone e sistema de aplicação.</p><a class="ver" href="https://www.behance.net/gallery/251930591/Bullaraco-branding" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+      <article class="case" id="p08">
+        <a class="img" href="https://www.behance.net/gallery/94418613/Governo-do-Estado-do-Rio-de-Janeiro" target="_blank" rel="noopener"><img src="img/08-governo-rj.jpg" width="1400" height="777" alt="Capa do projeto de redes sociais do Governo do Estado do Rio de Janeiro" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>08</b><span class="tag">Social media</span>2019 a 2020</div><h3>Governo do Estado do Rio de Janeiro</h3><p>Criações para as redes sociais do governo estadual.</p><a class="ver" href="https://www.behance.net/gallery/94418613/Governo-do-Estado-do-Rio-de-Janeiro" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+      <article class="case" id="p09">
+        <a class="img" href="https://www.behance.net/gallery/68331463/Prefeitura-de-Porto-Alegre-Social-Media" target="_blank" rel="noopener"><img src="img/09-porto-alegre.jpg" width="1400" height="778" alt="Capa do projeto de redes sociais da Prefeitura de Porto Alegre" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>09</b><span class="tag">Social media</span>2017 a 2019</div><h3>Prefeitura de Porto Alegre</h3><p>Criações para as redes sociais da prefeitura.</p><a class="ver" href="https://www.behance.net/gallery/68331463/Prefeitura-de-Porto-Alegre-Social-Media" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+      <article class="case" id="p10">
+        <a class="img" href="https://www.behance.net/gallery/94530373/Eleicoes-2018-Logofolio" target="_blank" rel="noopener"><img src="img/10-eleicoes-2018.jpg" width="1400" height="1238" alt="Marcas de campanha criadas para candidaturas nas eleições de 2018" loading="lazy"></a>
+        <div class="txt"><div class="meta"><b>10</b><span class="tag">Logofólio</span>2018</div><h3>Eleições 2018</h3><p>Identidade visual e material de apoio para as campanhas de 35 bolsistas de todas as regiões do país.</p><a class="ver" href="https://www.behance.net/gallery/94530373/Eleicoes-2018-Logofolio" target="_blank" rel="noopener">Ver case ↗</a></div>
+      </article>
+    </div>
+    <p style="margin-top:22px"><a class="ver" style="color:var(--eletrico);font-weight:700;text-decoration:none" href="https://behance.net/anamartinsoficial" target="_blank" rel="noopener">Portfólio completo no Behance ↗</a></p>
+  </section>
+
+  <section class="secao" id="formacao" aria-labelledby="h-form">
+    <div class="olho">Formação</div>
+    <h2 class="grande" id="h-form">Sigo estudando.</h2>
+    <div class="formacao">
+      <div class="card"><div class="badge b1">01</div><b>Mestrado Profissional em Comunicação Digital e Cultura de Dados</b><span>FGV Comunicação Rio</span><br><span class="agora">Em andamento</span></div>
+      <div class="card"><div class="badge b2">02</div><b>Certificação em IA Generativa</b><span>MIT</span></div>
+      <div class="card"><div class="badge b3">03</div><b>Pós-graduação em Criação de Conteúdo Audiovisual</b><span>FAAP</span></div>
+      <div class="card"><div class="badge b4">04</div><b>Comunicação Social, Publicidade e Propaganda</b><span>Unisinos, 2015</span></div>
+    </div>
+    <p class="extra">Integrante do Observatório de Pesquisa sobre Mulheres da FGV.</p>
+  </section>
+
+  <section class="secao" id="sobre" aria-labelledby="h-sobre">
+    <div class="olho">Sobre</div>
+    <h2 class="grande" id="h-sobre">Gosto de sistema.</h2>
+    <div class="sobre">
+      <p class="lead">Comecei na Prefeitura de Porto Alegre e no Governo do Estado do Rio de Janeiro, passei pela E3 Comunicação Integrada e, no RenovaBR, entrei como diretora de arte e saí como diretora de comunicação. Meu trabalho é criar a regra que faz a marca se sustentar quando muita gente passa a aplicá-la. Uso IA como etapa de produção, com direção autoral em cima.</p>
+      <ul class="card lista">
+        <li><b>Agora:</b> Diretora Criativa e Fundadora, POV MKT</li>
+        <li><b>Faço:</b> marca, campanha, editorial, redes e direção de time</li>
+        <li><b>Ferramentas:</b> Illustrator, Photoshop, InDesign, Figma, After Effects</li>
+        <li><b>IA aplicada:</b> imagem em série, animação assistida e fluxos automatizados</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao" id="contato" aria-labelledby="h-cont">
+    <div class="contato grao">
+      <span class="esfera e2"></span><span class="esfera e4"></span>
+      <div class="olho" id="h-cont">Contato</div>
+      <a class="email" href="mailto:ammartins.ana@gmail.com">ammartins.ana@gmail.com</a>
+      <div class="acoes" style="margin-top:0">
+        <a class="btn-claro" href="https://behance.net/anamartinsoficial" target="_blank" rel="noopener">Behance ↗</a>
+        <a class="btn-contorno" href="https://linkedin.com/in/ana-martinsoficial" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn-contorno" href="https://anamartinsoficial.github.io" target="_blank" rel="noopener">Currículo ↗</a>
+        <a class="btn-contorno" href="tel:+5521990934804">(21) 99093-4804</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <span>Ana Martins · Direção de arte e criação · Rio de Janeiro</span>
+  </div>
+</footer>
+
+<div class="preview" aria-hidden="true"><img alt=""></div>
+
+<script>
+  (function () {
+    var list = document.querySelector('.indice ol');
+    var pv = document.querySelector('.preview');
+    var img = pv.querySelector('img');
+    if (!list || !window.matchMedia('(hover: hover)').matches) return;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var x = 0, y = 0, cx = 0, cy = 0, raf = null;
+    function place() {
+      cx = still ? x : cx + (x - cx) * 0.18;
+      cy = still ? y : cy + (y - cy) * 0.18;
+      var w = pv.offsetWidth, h = pv.offsetHeight;
+      var left = Math.min(cx + 28, window.innerWidth - w - 16);
+      var top = Math.min(Math.max(cy - h / 2, 16), window.innerHeight - h - 16);
+      pv.style.transform = 'translate3d(' + left + 'px,' + top + 'px,0)';
+      raf = (Math.abs(x - cx) + Math.abs(y - cy) > 0.5 && !still) ? requestAnimationFrame(place) : null;
+    }
+    list.addEventListener('mousemove', function (e) { x = e.clientX; y = e.clientY; if (!raf) raf = requestAnimationFrame(place); });
+    list.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('mouseenter', function (e) {
+        img.src = a.dataset.img;
+        if (!pv.classList.contains('on')) { cx = x = e.clientX; cy = y = e.clientY; place(); }
+        pv.classList.add('on');
+      });
+    });
+    list.addEventListener('mouseleave', function () { pv.classList.remove('on'); });
+    window.addEventListener('scroll', function () { pv.classList.remove('on'); }, { passive: true });
+  })();
+</script>
+</body>
+</html>
